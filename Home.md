@@ -5,3 +5,15 @@ At work a contractor suggested that he wanted to use multiple unit testing frame
 ## Track in Issues
 
 I've added some issues to track adding and testing xUnit (just finished), MSTest, and nUnit. (Note: I've never written an nUnit unit test before, so this will be new for me.)
+
+## Configuration I used for MSTests
+
+Here are the choices I made, when adding the MSTest Test project to this solution:
+
+- Added .NET 9 (of course)
+   - but the Additional Information window, when adding the MSTest project, had "Use MSTest.Sdk" checkbox. It wasn't checked, but I thought I would add it as I thought it likely that developers who typically use MSTest would choose to add it.
+- Test runner: VSTest
+- Coverage tool: Microsoft.CodeCoverage
+   - I am not sure what this is, but it was already selected so I left it alone
+- Fixture: None
+   - Another thing that I don't know what it is, but this was the default as I left it alone
