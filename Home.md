@@ -17,3 +17,9 @@ Here are the choices I made, when adding the MSTest Test project to this solutio
    - I am not sure what this is, but it was already selected so I left it alone
 - Fixture: None
    - Another thing that I don't know what it is, but this was the default as I left it alone
+
+## Configuration of the nUnit project
+
+First, when I went to add it VS 2022 called it "NUnit 3", so that's what I selected. It is more appropriate for a cross-platform application like .NET 9 can produce. (There was another NUnit project type, but it was for the older .NET Framework.) There was nothing more to configure in VS 2022 other than selecting .NET 9.
+
+Note: I have never used NUnit before, but what I'm doing here is very simple, so it shouldn't be hard.
